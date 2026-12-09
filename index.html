@@ -177,11 +177,12 @@ button,input,select,textarea{font:inherit}
 .tile-photo .cap{display:block;margin-top:.8rem;font-style:italic;color:var(--gold-soft)}
 .tile-photo .tag{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-family:var(--font-ui);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;background:var(--maroon-deep);color:var(--gold-soft);border:1px solid var(--gold);border-radius:99px;padding:.15rem .6rem;z-index:2}
 .nav{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
-.film{max-width:780px;margin:1rem auto 0;padding-left:var(--gutter-l);padding-right:var(--gutter-r);text-align:center}
+.film{max-width:480px;margin:1rem auto 0;padding-left:var(--gutter-l);padding-right:var(--gutter-r);text-align:center}
 .film h3{font-family:var(--font-display);font-weight:400;font-size:1.7rem;margin-top:.3rem;margin-bottom:1.4rem}
-.film-frame{position:relative;aspect-ratio:16/9;border:4px solid var(--gold);border-radius:16px;overflow:hidden;background:var(--maroon);box-shadow:0 18px 40px rgba(0,0,0,.5)}
-.film-frame video,.film-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.film-frame{position:relative;border:4px solid var(--gold);border-radius:16px;overflow:hidden;background:var(--maroon);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.film-frame video,.film-frame img{width:100%;height:auto;display:block}
 .film-frame video{background:#000}
+#filmPoster{width:100%}
 .play{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:.7rem;background:linear-gradient(rgba(46,6,16,.4),rgba(46,6,16,.72));padding:1rem}
 .play i{width:64px;height:64px;border-radius:50%;border:3px solid var(--marigold);display:block;position:relative}
 .play i::after{content:"";position:absolute;left:25px;top:17px;border-left:20px solid var(--marigold);border-top:12px solid transparent;border-bottom:12px solid transparent}
@@ -463,13 +464,16 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
     </div>
     <div class="scroller" id="scroller" tabindex="0" aria-label="Photo gallery"></div>
     <div class="film">
-      <span class="eyebrow" data-i18n="fiEye">Pre-wedding film</span>
+      <span class="eyebrow" data-i18n="fiEye">Pre-wedding shoot</span>
       <h3 data-bind="coupleNames">Meera &amp; Aarav</h3>
       <div class="film-frame">
         <video id="film" controls playsinline preload="metadata" hidden></video>
-        <div id="filmPoster"><img id="filmImg" alt=""><div class="play"><i></i><span data-i18n="fiHint">Your film plays here</span></div></div>
+        <div id="filmPoster">
+          <img id="filmImg" src="c:\Users\ayush jaishi\Downloads\WhatsApp Image 2026-12-09 at 2.32.33 PM.jpeg" alt="Pre-wedding shoot">
+          <div class="play" id="filmOverlay" hidden><i></i><span data-i18n="fiHint">Your photo or video appears here</span></div>
+        </div>
       </div>
-      <div class="row"><button class="btn solid" id="filmBtn" type="button" data-i18n="addVideo">Add your video</button></div>
+      <div class="row"><button class="btn solid" id="filmBtn" type="button" data-i18n="addVideo">Change photo or video</button></div>
     </div>
   </section>
 
@@ -560,7 +564,7 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
         <button class="btn solid" id="rsvpBtn" type="submit" data-i18n="rsSend">Send my reply</button>
         <p class="msg" id="rsvpMsg" role="status"></p>
       </form>
-      <p class="off" id="rsvpOff" hidden data-i18n="rsOff">Replies are collected when you open this invitation signed in to Claude. Until then, please confirm with the family directly.</p>
+      <p class="off" id="rsvpOff" hidden data-i18n="rsOff">Replies are collected when you open this invite. Until then, please confirm with the family directly.</p>
     </div>
   </section>
 
@@ -582,7 +586,7 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
         <button class="btn solid" id="blBtn" type="submit" data-i18n="blSend">Post blessing</button>
         <p class="msg" id="blMsgOut" role="status"></p>
       </form>
-      <p class="off" id="blOff" hidden data-i18n="blOff">The blessings wall opens when you view this invitation signed in to Claude.</p>
+      <p class="off" id="blOff" hidden data-i18n="blOff">The blessings wall is currently unavailable. Please share your wishes with the family directly.</p>
     </div>
     <div class="wrap"><div class="wall" id="wall"></div></div>
   </section>
@@ -654,7 +658,7 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
 <input type="file" id="photoInput" accept="image/*" multiple hidden>
 <input type="file" id="brideInput" accept="image/*" hidden>
 <input type="file" id="groomInput" accept="image/*" hidden>
-<input type="file" id="videoInput" accept="video/*" hidden>
+<input type="file" id="videoInput" accept="image/*,video/*" hidden>
 <input type="file" id="songInput" accept="audio/*" hidden>
 <canvas id="petals" aria-hidden="true"></canvas>
 
@@ -683,7 +687,7 @@ en:{youInvited:'You are invited',tapOpen:'Tap to open',hostPre:'Together with ',
  s4y:'2026',s4t:'The roka',s4d:'Both families met, shared sweets and fixed the date.',
  fmEye:'Meet the families',fmTitle:'Two families, one celebration',fmBride:'The bride\'s family',fmGroom:'The groom\'s family',parentsPre:'Parents of ',parentsPost:'',
  gaEye:'Our moments',gaTitle:'A glimpse of our story',addPhotos:'Add photos',gaNote:'The six pictures marked Demo are illustrations. Added photos appear first and stay on this device only.',
- fiEye:'Pre-wedding film',fiHint:'Your film plays here',addVideo:'Add your video',
+ fiEye:'Pre-wedding shoot',fiHint:'Your photo or video appears here',addVideo:'Change photo or video',
  veEye:'The venue',veText:'A courtyard haveli with painted arches, marble terraces and a view of the lake.',openMaps:'Open in Maps',shareWa:'Share on WhatsApp',
  trEye:'Plan your visit',trTitle:'Getting here and staying',air:'By air',airHint:'Nearest airport. Book a taxi to the venue.',train:'By train',trainHint:'Nearest station. Taxis and autos run from here.',
  stay:'Where to stay',weather:'Weather',weatherTxt:'Pleasant days and cool evenings in February. Carry a shawl for the night functions.',contact:'Local contact',copy:'Copy',copied:'Copied',
@@ -694,7 +698,7 @@ en:{youInvited:'You are invited',tapOpen:'Tap to open',hostPre:'Together with ',
  rsOff:'Replies are collected when you open this invitation signed in to Claude. Until then, please confirm with the family directly.',
  rsDenied:'Replies are open to invited guests only. Please confirm with the family directly.',rsNeedName:'Please enter your name.',rsNeedEv:'Pick at least one ceremony.',rsErr:'Could not send your reply. Please try again.',
  blEye:'Blessings',blTitle:'Leave a blessing for the couple',blName:'Your name',blMsg:'Your message',blSend:'Post blessing',blEmpty:'Be the first to leave a blessing.',
- blThanks:'Your blessing is on the wall. Thank you.',blOff:'The blessings wall opens when you view this invitation signed in to Claude.',blDenied:'Posting is open to invited guests only.',blNeed:'Please add your name and a message.',blDel:'Remove',
+ blThanks:'Your blessing is on the wall. Thank you.',blOff:'The blessings wall is currently unavailable. Please share your wishes with the family directly.',blDenied:'Posting is open to invited guests only.',blNeed:'Please add your name and a message.',blDel:'Remove',
  ftMsg:'With the blessings of our elders, we look forward to celebrating with you.',editBtn:'✎ Personalise',musicOn:'♪ Music on',musicOff:'♪ Music off'},
 hi:{youInvited:'आप सादर आमंत्रित हैं',tapOpen:'खोलने के लिए छुएँ',hostPre:'',hostPost:' की ओर से, आपको इनके विवाह उत्सव में सादर आमंत्रण',
  greetPre:'प्रिय ',greetPost:', आपका हार्दिक स्वागत है',addBride:'दुल्हन की फोटो जोड़ें',addGroom:'दूल्हे की फोटो जोड़ें',seeEvents:'उत्सव देखें',
@@ -710,7 +714,7 @@ hi:{youInvited:'आप सादर आमंत्रित हैं',tapOpen:
  s4y:'2026',s4t:'रोका',s4d:'दोनों परिवार मिले, मिठाई बाँटी और तिथि तय की।',
  fmEye:'परिवारों से मिलिए',fmTitle:'दो परिवार, एक उत्सव',fmBride:'वधू पक्ष',fmGroom:'वर पक्ष',parentsPre:'',parentsPost:' के माता-पिता',
  gaEye:'हमारे पल',gaTitle:'हमारी कहानी की झलक',addPhotos:'फोटो जोड़ें',gaNote:'‘डेमो’ वाले छह चित्र नमूने हैं। जोड़ी गई फोटो सबसे पहले दिखेंगी और केवल इसी डिवाइस पर रहेंगी।',
- fiEye:'प्री-वेडिंग फिल्म',fiHint:'आपकी फिल्म यहाँ चलेगी',addVideo:'वीडियो जोड़ें',
+ fiEye:'प्री-वेडिंग शूट',fiHint:'आपकी फोटो या वीडियो यहाँ दिखेगी',addVideo:'फोटो या वीडियो बदलें',
  veEye:'विवाह स्थल',veText:'रंगे हुए मेहराबों, संगमरमर की छतों और झील के नज़ारे वाली एक आँगन-हवेली।',openMaps:'मैप में खोलें',shareWa:'व्हाट्सऐप पर भेजें',
  trEye:'यात्रा और ठहराव',trTitle:'यहाँ कैसे पहुँचें और कहाँ ठहरें',air:'हवाई मार्ग',airHint:'सबसे निकट का हवाई अड्डा। विवाह स्थल तक टैक्सी लें।',train:'रेल मार्ग',trainHint:'सबसे निकट का स्टेशन। यहाँ से टैक्सी और ऑटो मिलते हैं।',
  stay:'ठहरने की व्यवस्था',weather:'मौसम',weatherTxt:'फरवरी में दिन सुहावने और शामें ठंडी रहती हैं। रात के कार्यक्रमों के लिए शॉल साथ रखें।',contact:'स्थानीय संपर्क',copy:'कॉपी करें',copied:'कॉपी हो गया',
@@ -989,7 +993,6 @@ var DEMO=[['couple','Engagement day'],['palace','Lakeside at sunset'],['mandap',
 var uri={};DEMO.forEach(function(d){uri[d[0]]=SCENES[d[0]]()});
 $('brideImg').src=SCENES.bride();
 $('groomImg').src=SCENES.groom();
-$('filmImg').src=uri.palace;
 
 /* ---------- Gallery ---------- */
 var scroller=$('scroller');
@@ -1030,12 +1033,25 @@ $('lbClose').addEventListener('click',closeLb);
 $('lightbox').addEventListener('click',function(e){if(e.target===$('lightbox'))closeLb()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();$('drawer').classList.remove('on')}});
 
-/* ---------- Pre-wedding film ---------- */
+/* ---------- Pre-wedding photo or video ---------- */
 var film=$('film');
 $('filmBtn').addEventListener('click',function(){$('videoInput').click()});
 $('videoInput').addEventListener('change',function(e){
   var f=e.target.files&&e.target.files[0];
-  if(f&&/^video\//.test(f.type)){film.src=URL.createObjectURL(f);film.hidden=false;$('filmPoster').hidden=true}
+  if(!f){e.target.value='';return}
+  var url=URL.createObjectURL(f);
+  if(/^video\//.test(f.type)){
+    film.src=url;
+    film.hidden=false;
+    $('filmPoster').hidden=true;
+  }else if(/^image\//.test(f.type)){
+    film.pause();
+    film.removeAttribute('src');
+    film.hidden=true;
+    $('filmImg').src=url;
+    $('filmPoster').hidden=false;
+    $('filmOverlay').hidden=true;
+  }
   e.target.value='';
 });
 film.addEventListener('play',function(){ducked=true;applyGain()});
