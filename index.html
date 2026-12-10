@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Shubh Vivah Invitation</title>
-<meta name="claude:search" content="An interactive Indian wedding invitation website with a Hindi and English toggle. Carved Rajasthani doors swing open, then a live countdown, ceremony cards with add-to-calendar, a baraat procession scene, love story, families, photo gallery and film, travel and stay details, RSVP form and a blessings wall for guests. Maroon, marigold and gold haveli look with background music. Also called a digital shaadi card or e-invite.">
+<meta name="claude:search" content="An interactive Indian wedding invitation website with a Hindi and English toggle. Carved Rajasthani doors swing open, then a live countdown, ceremony cards with add-to-calendar, a baraat procession scene, love story, families, photo gallery and pre-wedding shoot photos, travel and stay details, RSVP form and a blessings wall for guests. Maroon, marigold and gold haveli look with background music. Also called a digital shaadi card or e-invite.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,6 +104,10 @@ button,input,select,textarea{font:inherit}
 .person figcaption{margin-top:2rem;display:flex;flex-direction:column;align-items:center;gap:.2rem}
 .person figcaption .dev{font-size:clamp(1.1rem,3.6vw,1.5rem);color:var(--marigold)}
 .person .pname{font-family:var(--font-display);font-size:clamp(1.3rem,4.5vw,2rem);color:var(--ivory)}
+.price{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;max-width:560px;margin:2rem auto 0;padding:1rem 1.4rem;border:2px dashed var(--gold);border-radius:18px;background:rgba(255,182,39,.1);text-align:left}
+.price-amt{font-family:var(--font-display);font-size:clamp(2.2rem,8vw,3rem);line-height:1;color:var(--marigold)}
+.price-txt{display:flex;flex-direction:column;min-width:0;flex:1 1 220px;font-family:var(--font-ui);font-size:.9rem;color:var(--gold-soft)}
+.price-txt b{font-size:1.05rem;color:var(--ivory)}
 .dateline{margin-top:3rem;font-family:var(--font-display);font-size:clamp(1.4rem,5vw,2.2rem);color:var(--marigold)}
 .where{margin-top:.4rem;color:var(--gold-soft);font-size:1.3rem}
 .cue{margin-top:2.2rem;font-family:var(--font-ui);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
@@ -168,7 +172,7 @@ button,input,select,textarea{font:inherit}
 .fam .fn{margin-top:.6rem;font-size:1.3rem;overflow-wrap:anywhere}
 .fam .parents{margin-top:.2rem;color:var(--gold-soft);font-style:italic}
 
-/* ---------- Gallery & film ---------- */
+/* ---------- Gallery & pre-wedding shoot ---------- */
 .gallery{background:radial-gradient(circle,rgba(217,164,65,.12) 0 1.5px,transparent 2px) 0 0/28px 28px,var(--maroon-deep);padding-top:3.8rem;padding-bottom:4rem}
 .scroller{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:2rem var(--gutter-r) 2.4rem var(--gutter-l);perspective:1200px;scrollbar-width:thin;scrollbar-color:var(--gold) var(--maroon)}
 .tile-photo{flex:0 0 min(72vw,280px);min-width:0;scroll-snap-align:center;position:relative;cursor:zoom-in;transition:transform .2s ease-out;border:none;background:none;padding:0;color:inherit;text-align:center}
@@ -177,16 +181,13 @@ button,input,select,textarea{font:inherit}
 .tile-photo .cap{display:block;margin-top:.8rem;font-style:italic;color:var(--gold-soft)}
 .tile-photo .tag{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-family:var(--font-ui);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;background:var(--maroon-deep);color:var(--gold-soft);border:1px solid var(--gold);border-radius:99px;padding:.15rem .6rem;z-index:2}
 .nav{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
-.film{max-width:480px;margin:1rem auto 0;padding-left:var(--gutter-l);padding-right:var(--gutter-r);text-align:center}
-.film h3{font-family:var(--font-display);font-weight:400;font-size:1.7rem;margin-top:.3rem;margin-bottom:1.4rem}
-.film-frame{position:relative;border:4px solid var(--gold);border-radius:16px;overflow:hidden;background:var(--maroon);box-shadow:0 18px 40px rgba(0,0,0,.5)}
-.film-frame video,.film-frame img{width:100%;height:auto;display:block}
-.film-frame video{background:#000}
-#filmPoster{width:100%}
-.play{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:.7rem;background:linear-gradient(rgba(46,6,16,.4),rgba(46,6,16,.72));padding:1rem}
-.play i{width:64px;height:64px;border-radius:50%;border:3px solid var(--marigold);display:block;position:relative}
-.play i::after{content:"";position:absolute;left:25px;top:17px;border-left:20px solid var(--marigold);border-top:12px solid transparent;border-bottom:12px solid transparent}
-.play span{font-style:italic;color:var(--ivory)}
+.shoot{max-width:1000px;margin:1rem auto 0;padding-left:var(--gutter-l);padding-right:var(--gutter-r);text-align:center}
+.shoot h3{font-family:var(--font-display);font-weight:400;font-size:1.7rem;margin-top:.3rem;margin-bottom:1.4rem}
+.shoot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.1rem}
+.shoot-item{position:relative;min-width:0;border:4px solid var(--gold);border-radius:14px;overflow:hidden;background:var(--maroon);box-shadow:0 16px 34px rgba(0,0,0,.5);padding:0;cursor:zoom-in;aspect-ratio:3/4;display:block}
+.shoot-item img{width:100%;height:100%;object-fit:cover;display:block}
+.shoot-item .tag{position:absolute;top:8px;left:8px;font-family:var(--font-ui);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;background:var(--maroon-deep);color:var(--gold-soft);border:1px solid var(--gold);border-radius:99px;padding:.15rem .6rem}
+.shoot-x{position:absolute;top:8px;right:8px;z-index:2;font-family:var(--font-ui);font-size:.75rem;background:var(--maroon-deep);color:var(--gold-soft);border:1px solid var(--gold);border-radius:99px;padding:.2rem .7rem;cursor:pointer}
 .lightbox{position:fixed;inset:0;z-index:90;background:rgba(20,2,8,.93);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) var(--gutter-r) max(16px,env(safe-area-inset-bottom,0px)) var(--gutter-l)}
 .lightbox[hidden]{display:none}
 .lightbox img{max-width:100%;max-height:100%;border:4px solid var(--gold);border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.7)}
@@ -246,6 +247,8 @@ button,input,select,textarea{font:inherit}
 /* ---------- Host view ---------- */
 .host{background:var(--paper);color:var(--ink);border-top:6px solid var(--gold);padding-top:3rem;padding-bottom:4rem}
 .host[hidden]{display:none}
+.host{padding-top:calc(3rem + env(safe-area-inset-top,0px));min-height:100vh}
+body.admin-mode .page>*:not(#host),body.admin-mode .fab,body.admin-mode canvas#petals,body.admin-mode .drawer{display:none!important}
 .hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
 .hstat{background:var(--ivory);border:2px solid var(--gold);border-radius:12px;padding:.9rem;text-align:center}
 .hstat b{display:block;font-family:var(--font-display);font-weight:400;font-size:2rem;color:var(--wine)}
@@ -343,6 +346,10 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
       <p class="dateline" id="dateline"></p>
       <p class="where"><span data-bind="venue">Rang Mahal Haveli</span> · <span data-bind="city">Udaipur, Rajasthan</span></p>
       <div class="row"><a class="btn solid" href="#events" data-i18n="seeEvents">See the celebrations</a></div>
+      <div class="price" aria-label="Template price">
+        <span class="price-amt">₹499</span>
+        <span class="price-txt"><b data-i18n="prTitle">This wedding invitation template</b><span data-i18n="prSub">Your names, photos, dates, music, RSVP and blessings wall in one website.</span></span>
+      </div>
       <p class="demo-note" data-i18n="demoPortraits">These are illustrated demo portraits. Tap Add photo under each one to use your real pictures.</p>
       <p class="cue" data-i18n="scroll">Scroll ↓</p>
     </div>
@@ -463,17 +470,12 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
       </div>
     </div>
     <div class="scroller" id="scroller" tabindex="0" aria-label="Photo gallery"></div>
-    <div class="film">
+    <div class="shoot" id="shoot">
       <span class="eyebrow" data-i18n="fiEye">Pre-wedding shoot</span>
       <h3 data-bind="coupleNames">Meera &amp; Aarav</h3>
-      <div class="film-frame">
-        <video id="film" controls playsinline preload="metadata" hidden></video>
-        <div id="filmPoster">
-          <img id="filmImg" src="c:\Users\ayush jaishi\Downloads\WhatsApp Image 2026-12-09 at 2.32.33 PM.jpeg" alt="Pre-wedding shoot">
-          <div class="play" id="filmOverlay" hidden><i></i><span data-i18n="fiHint">Your photo or video appears here</span></div>
-        </div>
-      </div>
-      <div class="row"><button class="btn solid" id="filmBtn" type="button" data-i18n="addVideo">Change photo or video</button></div>
+      <div class="shoot-grid" id="shootGrid"></div>
+      <p class="demo-note" id="shootNote" role="status"></p>
+      <div class="row"><button class="btn solid" id="shootBtn" type="button" data-i18n="addShoot">Add pre-wedding photos</button></div>
     </div>
   </section>
 
@@ -563,8 +565,8 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
         </div>
         <button class="btn solid" id="rsvpBtn" type="submit" data-i18n="rsSend">Send my reply</button>
         <p class="msg" id="rsvpMsg" role="status"></p>
+        <a class="btn solid" id="rsvpWa" href="#" target="_blank" rel="noopener" hidden data-i18n="waSend">Send on WhatsApp</a>
       </form>
-      <p class="off" id="rsvpOff" hidden data-i18n="rsOff">Replies are collected when you open this invite. Until then, please confirm with the family directly.</p>
     </div>
   </section>
 
@@ -585,15 +587,16 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
         </div>
         <button class="btn solid" id="blBtn" type="submit" data-i18n="blSend">Post blessing</button>
         <p class="msg" id="blMsgOut" role="status"></p>
+        <a class="btn solid" id="blWa" href="#" target="_blank" rel="noopener" hidden data-i18n="waSend">Send on WhatsApp</a>
       </form>
-      <p class="off" id="blOff" hidden data-i18n="blOff">The blessings wall is currently unavailable. Please share your wishes with the family directly.</p>
     </div>
     <div class="wrap"><div class="wall" id="wall"></div></div>
   </section>
 
   <section class="host" id="host" hidden>
     <div class="wrap narrow">
-      <span class="eyebrow" style="color:var(--wine)">Host view</span>
+      <a class="btn" id="backBtn" href="#top" style="color:var(--wine);border-color:var(--wine)">← Back to invitation</a>
+      <p class="eyebrow" style="color:var(--wine);margin-top:1.6rem">Host dashboard</p>
       <h2 class="h2">Replies so far</h2>
       <p class="ui" style="font-size:.9rem;margin-top:.4rem">Only you and other editors of this page see this section.</p>
       <div class="hstats">
@@ -602,6 +605,7 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
         <div class="hstat"><b id="hs-g">0</b><span>Guests</span></div>
       </div>
       <div class="hev" id="hev"></div>
+      <div class="row" style="justify-content:flex-start"><button class="btn" id="copyList" type="button" style="color:var(--wine);border-color:var(--wine)">Copy list for a spreadsheet</button></div>
       <div class="hlist" id="hlist"></div>
     </div>
   </section>
@@ -641,11 +645,14 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
   <label class="field"><span>Nearest station</span><input id="f-station" autocomplete="off"></label>
   <label class="field"><span>Where to stay</span><input id="f-stay" autocomplete="off"></label>
   <label class="field"><span>Local contact number</span><input id="f-contact" autocomplete="off"></label>
+  <label class="field"><span>Family WhatsApp number (with country code)</span><input id="f-whatsapp" type="text" inputmode="tel" autocomplete="off" placeholder="919876543210"></label>
   <label class="field"><span>Live stream link (https)</span><input id="f-stream" type="text" autocomplete="off" placeholder="https://"></label>
   <h4>Music</h4>
   <p class="ui">Play a song you like in place of the built-in tune. It plays on this device only.</p>
   <button class="btn" id="songBtn" type="button">Use my own song</button>
   <button class="btn" id="songOff" type="button">Back to the default tune</button>
+  <h4>Host</h4>
+  <button class="btn" id="adminBtn" type="button" hidden>Open host dashboard</button>
   <h4>Guest link</h4>
   <p class="ui">Make a link that greets one guest by name.</p>
   <label class="field"><span>Guest name</span><input id="g-name" autocomplete="off" placeholder="Sharma Ji"></label>
@@ -658,7 +665,7 @@ canvas#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;
 <input type="file" id="photoInput" accept="image/*" multiple hidden>
 <input type="file" id="brideInput" accept="image/*" hidden>
 <input type="file" id="groomInput" accept="image/*" hidden>
-<input type="file" id="videoInput" accept="image/*,video/*" hidden>
+<input type="file" id="shootInput" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
 <input type="file" id="songInput" accept="audio/*" hidden>
 <canvas id="petals" aria-hidden="true"></canvas>
 
@@ -687,7 +694,8 @@ en:{youInvited:'You are invited',tapOpen:'Tap to open',hostPre:'Together with ',
  s4y:'2026',s4t:'The roka',s4d:'Both families met, shared sweets and fixed the date.',
  fmEye:'Meet the families',fmTitle:'Two families, one celebration',fmBride:'The bride\'s family',fmGroom:'The groom\'s family',parentsPre:'Parents of ',parentsPost:'',
  gaEye:'Our moments',gaTitle:'A glimpse of our story',addPhotos:'Add photos',gaNote:'The six pictures marked Demo are illustrations. Added photos appear first and stay on this device only.',
- fiEye:'Pre-wedding shoot',fiHint:'Your photo or video appears here',addVideo:'Change photo or video',
+ prTitle:'This wedding invitation template',prSub:'Your names, photos, dates, music, RSVP and blessings wall in one website.',
+ fiEye:'Pre-wedding shoot',addShoot:'Add pre-wedding photos',shDemo:'Demo',shRemove:'Remove',shNoteGuest:'Photos you add here stay on this device only.',shNoteHost:'Photos you add are saved for every guest.',shNoteDemo:'These three are illustrations. Add your own shoot photos to replace them.',shBusy:'Uploading…',shDone:'Photos saved for every guest.',shErr:'Could not upload. Use JPG, PNG or WebP under 32 MB.',
  veEye:'The venue',veText:'A courtyard haveli with painted arches, marble terraces and a view of the lake.',openMaps:'Open in Maps',shareWa:'Share on WhatsApp',
  trEye:'Plan your visit',trTitle:'Getting here and staying',air:'By air',airHint:'Nearest airport. Book a taxi to the venue.',train:'By train',trainHint:'Nearest station. Taxis and autos run from here.',
  stay:'Where to stay',weather:'Weather',weatherTxt:'Pleasant days and cool evenings in February. Carry a shawl for the night functions.',contact:'Local contact',copy:'Copy',copied:'Copied',
@@ -695,10 +703,9 @@ en:{youInvited:'You are invited',tapOpen:'Tap to open',hostPre:'Together with ',
  rsEye:'Kindly reply',rsTitle:'Will you join us?',rsYes:'Joyfully accept',rsNo:'Regretfully decline',rsName:'Your name',rsGuests:'Number of guests',rsWhich:'Which ceremonies will you attend?',
  rsMeal:'Food preference',mealVeg:'Vegetarian',mealJain:'Jain',mealNon:'Non-vegetarian',mealAny:'No preference',rsNote:'Anything we should know?',rsNotePh:'Allergies, children, wheelchair access',
  rsSend:'Send my reply',rsThanks:'Thank you, {n}. Your reply is saved. You can change it any time.',
- rsOff:'Replies are collected when you open this invitation signed in to Claude. Until then, please confirm with the family directly.',
- rsDenied:'Replies are open to invited guests only. Please confirm with the family directly.',rsNeedName:'Please enter your name.',rsNeedEv:'Pick at least one ceremony.',rsErr:'Could not send your reply. Please try again.',
+  rsFb:'Tap the button to send your reply to the family on WhatsApp.',waSend:'Send on WhatsApp',rsNeedName:'Please enter your name.',rsNeedEv:'Pick at least one ceremony.',rsErr:'Could not send your reply. Please try again.',
  blEye:'Blessings',blTitle:'Leave a blessing for the couple',blName:'Your name',blMsg:'Your message',blSend:'Post blessing',blEmpty:'Be the first to leave a blessing.',
- blThanks:'Your blessing is on the wall. Thank you.',blOff:'The blessings wall is currently unavailable. Please share your wishes with the family directly.',blDenied:'Posting is open to invited guests only.',blNeed:'Please add your name and a message.',blDel:'Remove',
+ blThanks:'Your blessing is on the wall. Thank you.',blFb:'Your blessing is added below on this device. Tap the button to send it to the family on WhatsApp.',blNeed:'Please add your name and a message.',blDel:'Remove',
  ftMsg:'With the blessings of our elders, we look forward to celebrating with you.',editBtn:'✎ Personalise',musicOn:'♪ Music on',musicOff:'♪ Music off'},
 hi:{youInvited:'आप सादर आमंत्रित हैं',tapOpen:'खोलने के लिए छुएँ',hostPre:'',hostPost:' की ओर से, आपको इनके विवाह उत्सव में सादर आमंत्रण',
  greetPre:'प्रिय ',greetPost:', आपका हार्दिक स्वागत है',addBride:'दुल्हन की फोटो जोड़ें',addGroom:'दूल्हे की फोटो जोड़ें',seeEvents:'उत्सव देखें',
@@ -714,7 +721,8 @@ hi:{youInvited:'आप सादर आमंत्रित हैं',tapOpen:
  s4y:'2026',s4t:'रोका',s4d:'दोनों परिवार मिले, मिठाई बाँटी और तिथि तय की।',
  fmEye:'परिवारों से मिलिए',fmTitle:'दो परिवार, एक उत्सव',fmBride:'वधू पक्ष',fmGroom:'वर पक्ष',parentsPre:'',parentsPost:' के माता-पिता',
  gaEye:'हमारे पल',gaTitle:'हमारी कहानी की झलक',addPhotos:'फोटो जोड़ें',gaNote:'‘डेमो’ वाले छह चित्र नमूने हैं। जोड़ी गई फोटो सबसे पहले दिखेंगी और केवल इसी डिवाइस पर रहेंगी।',
- fiEye:'प्री-वेडिंग शूट',fiHint:'आपकी फोटो या वीडियो यहाँ दिखेगी',addVideo:'फोटो या वीडियो बदलें',
+ prTitle:'यह वेडिंग इनविटेशन टेम्पलेट',prSub:'आपके नाम, फोटो, तिथियाँ, संगीत, RSVP और आशीर्वाद की दीवार, सब एक वेबसाइट में।',
+ fiEye:'प्री-वेडिंग शूट',addShoot:'प्री-वेडिंग फोटो जोड़ें',shDemo:'डेमो',shRemove:'हटाएँ',shNoteGuest:'यहाँ जोड़ी गई फोटो केवल इसी डिवाइस पर रहेंगी।',shNoteHost:'आपकी जोड़ी फोटो सभी अतिथियों को दिखेंगी।',shNoteDemo:'ये तीन चित्र नमूने हैं। इन्हें बदलने के लिए अपने शूट की फोटो जोड़ें।',shBusy:'अपलोड हो रहा है…',shDone:'फोटो सभी अतिथियों के लिए सहेज ली गईं।',shErr:'अपलोड नहीं हो सका। 32 MB से छोटी JPG, PNG या WebP फोटो चुनें।',
  veEye:'विवाह स्थल',veText:'रंगे हुए मेहराबों, संगमरमर की छतों और झील के नज़ारे वाली एक आँगन-हवेली।',openMaps:'मैप में खोलें',shareWa:'व्हाट्सऐप पर भेजें',
  trEye:'यात्रा और ठहराव',trTitle:'यहाँ कैसे पहुँचें और कहाँ ठहरें',air:'हवाई मार्ग',airHint:'सबसे निकट का हवाई अड्डा। विवाह स्थल तक टैक्सी लें।',train:'रेल मार्ग',trainHint:'सबसे निकट का स्टेशन। यहाँ से टैक्सी और ऑटो मिलते हैं।',
  stay:'ठहरने की व्यवस्था',weather:'मौसम',weatherTxt:'फरवरी में दिन सुहावने और शामें ठंडी रहती हैं। रात के कार्यक्रमों के लिए शॉल साथ रखें।',contact:'स्थानीय संपर्क',copy:'कॉपी करें',copied:'कॉपी हो गया',
@@ -722,10 +730,9 @@ hi:{youInvited:'आप सादर आमंत्रित हैं',tapOpen:
  rsEye:'कृपया उत्तर दें',rsTitle:'क्या आप हमारे साथ होंगे?',rsYes:'सहर्ष स्वीकार',rsNo:'खेद सहित असमर्थ',rsName:'आपका नाम',rsGuests:'अतिथियों की संख्या',rsWhich:'आप किन रस्मों में आएँगे?',
  rsMeal:'भोजन की पसंद',mealVeg:'शाकाहारी',mealJain:'जैन',mealNon:'मांसाहारी',mealAny:'कोई विशेष नहीं',rsNote:'कुछ और बताना चाहें?',rsNotePh:'एलर्जी, बच्चे, व्हीलचेयर की सुविधा',
  rsSend:'उत्तर भेजें',rsThanks:'धन्यवाद {n}। आपका उत्तर सुरक्षित है। आप इसे कभी भी बदल सकते हैं।',
- rsOff:'उत्तर तब दर्ज होते हैं जब आप इस निमंत्रण को Claude में साइन-इन करके खोलते हैं। तब तक कृपया परिवार से सीधे पुष्टि करें।',
- rsDenied:'उत्तर केवल आमंत्रित अतिथि दे सकते हैं। कृपया परिवार से सीधे पुष्टि करें।',rsNeedName:'कृपया अपना नाम लिखें।',rsNeedEv:'कम से कम एक रस्म चुनें।',rsErr:'उत्तर नहीं भेजा जा सका। कृपया फिर प्रयास करें।',
+  rsFb:'बटन दबाकर अपना उत्तर परिवार को व्हाट्सऐप पर भेजें।',waSend:'व्हाट्सऐप पर भेजें',rsNeedName:'कृपया अपना नाम लिखें।',rsNeedEv:'कम से कम एक रस्म चुनें।',rsErr:'उत्तर नहीं भेजा जा सका। कृपया फिर प्रयास करें।',
  blEye:'आशीर्वाद',blTitle:'नवदंपति के लिए आशीर्वाद लिखें',blName:'आपका नाम',blMsg:'आपका संदेश',blSend:'आशीर्वाद भेजें',blEmpty:'सबसे पहले आशीर्वाद आप दें।',
- blThanks:'आपका आशीर्वाद दीवार पर लग गया है। धन्यवाद।',blOff:'आशीर्वाद की दीवार तब खुलती है जब आप Claude में साइन-इन करके यह निमंत्रण देखते हैं।',blDenied:'संदेश केवल आमंत्रित अतिथि लिख सकते हैं।',blNeed:'कृपया अपना नाम और संदेश लिखें।',blDel:'हटाएँ',
+ blThanks:'आपका आशीर्वाद दीवार पर लग गया है। धन्यवाद।',blFb:'आपका आशीर्वाद इस डिवाइस पर नीचे जुड़ गया है। परिवार को भेजने के लिए बटन दबाएँ।',blNeed:'कृपया अपना नाम और संदेश लिखें।',blDel:'हटाएँ',
  ftMsg:'बड़ों के आशीर्वाद से, हम आपके साथ यह उत्सव मनाने की प्रतीक्षा में हैं।',editBtn:'✎ बदलें',musicOn:'♪ संगीत चालू',musicOff:'♪ संगीत बंद'}
 };
 function T(k){var d=I18N[lang];if(d&&d[k]!=null)return d[k];return I18N.en[k]!=null?I18N.en[k]:''}
@@ -733,7 +740,7 @@ function T(k){var d=I18N[lang];if(d&&d[k]!=null)return d[k];return I18N.en[k]!=n
 /* ---------- Config ---------- */
 var DEFAULTS={bride:'Meera',groom:'Aarav',hosts:'the Sharma and Rathore families',date:'2027-02-14',time:'17:00',venue:'Rang Mahal Haveli',city:'Udaipur, Rajasthan',
  brideFam:'Shri Rajendra & Smt. Sunita Sharma',groomFam:'Shri Vikram & Smt. Anita Rathore',
- airport:'Maharana Pratap Airport (UDR)',station:'Udaipur City (UDZ)',stay:'Rooms are held at the venue and nearby heritage hotels. Mention the wedding when you book.',contact:'+91 98765 43210',stream:''};
+ airport:'Maharana Pratap Airport (UDR)',station:'Udaipur City (UDZ)',stay:'Rooms are held at the venue and nearby heritage hotels. Mention the wedding when you book.',contact:'+91 98765 43210',whatsapp:'',stream:''};
 var cfg=Object.assign({},DEFAULTS);
 try{var saved=JSON.parse(localStorage.getItem('shubhVivahCfg')||'null');if(saved&&typeof saved==='object')Object.assign(cfg,saved)}catch(e){}
 function save(){try{localStorage.setItem('shubhVivahCfg',JSON.stringify(cfg))}catch(e){}}
@@ -1033,30 +1040,55 @@ $('lbClose').addEventListener('click',closeLb);
 $('lightbox').addEventListener('click',function(e){if(e.target===$('lightbox'))closeLb()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb();$('drawer').classList.remove('on')}});
 
-/* ---------- Pre-wedding photo or video ---------- */
-var film=$('film');
-$('filmBtn').addEventListener('click',function(){$('videoInput').click()});
-$('videoInput').addEventListener('change',function(e){
-  var f=e.target.files&&e.target.files[0];
-  if(!f){e.target.value='';return}
-  var url=URL.createObjectURL(f);
-  if(/^video\//.test(f.type)){
-    film.src=url;
-    film.hidden=false;
-    $('filmPoster').hidden=true;
-  }else if(/^image\//.test(f.type)){
-    film.pause();
-    film.removeAttribute('src');
-    film.hidden=true;
-    $('filmImg').src=url;
-    $('filmPoster').hidden=false;
-    $('filmOverlay').hidden=true;
-  }
+/* ---------- Pre-wedding shoot photos ---------- */
+var sharedIds=[],localPics=[],assetsApi=null,shootDocRef=null;
+function renderShoot(){
+  var g=$('shootGrid');g.innerHTML='';
+  var items=[];
+  sharedIds.forEach(function(id){items.push({src:'/_blob/'+id,id:id})});
+  localPics.forEach(function(u){items.push({src:u})});
+  var demo=!items.length;
+  if(demo){['couple','mandap','palace'].forEach(function(k){items.push({src:uri[k],demo:true})})}
+  items.forEach(function(it,i){
+    var w=document.createElement('div');w.style.position='relative';w.style.minWidth='0';
+    var b=document.createElement('button');b.type='button';b.className='shoot-item';
+    var cap=$('shoot').querySelector('h3').textContent+' · '+(i+1);
+    b.setAttribute('aria-label','Enlarge photo: '+cap);
+    var im=document.createElement('img');im.alt=cap;im.loading='lazy';im.src=it.src;b.appendChild(im);
+    if(it.demo){var t=document.createElement('span');t.className='tag';t.textContent=T('shDemo');b.appendChild(t)}
+    b.addEventListener('click',function(){openLb(it.src,cap)});
+    w.appendChild(b);
+    if(it.id&&assetsApi&&shootDocRef){
+      var x=document.createElement('button');x.type='button';x.className='shoot-x';x.textContent=T('shRemove');
+      x.addEventListener('click',function(){saveShared(sharedIds.filter(function(v){return v!==it.id}))});
+      w.appendChild(x);
+    }
+    g.appendChild(w);
+  });
+  $('shootNote').textContent=demo?T('shNoteDemo'):(assetsApi&&shootDocRef?T('shNoteHost'):(localPics.length?T('shNoteGuest'):''));
+}
+async function saveShared(ids){
+  try{await shootDocRef.set({ids:ids,updatedAt:Date.now()})}catch(e){$('shootNote').textContent=T('shErr')}
+}
+$('shootBtn').addEventListener('click',function(){$('shootInput').click()});
+$('shootInput').addEventListener('change',async function(e){
+  var files=Array.prototype.slice.call(e.target.files||[]).filter(function(f){return /^image\//.test(f.type)});
   e.target.value='';
+  if(!files.length)return;
+  if(assetsApi&&shootDocRef){
+    $('shootBtn').disabled=true;$('shootNote').textContent=T('shBusy');
+    var ids=sharedIds.slice(),failed=false;
+    for(var i=0;i<files.length;i++){
+      try{var r=await assetsApi.upload(files[i]);ids.push(r.id)}catch(err){failed=true}
+    }
+    if(ids.length!==sharedIds.length)await saveShared(ids);
+    $('shootBtn').disabled=false;
+    if(failed)$('shootNote').textContent=T('shErr');else if(ids.length!==sharedIds.length)$('shootNote').textContent=T('shDone');
+  }else{
+    files.forEach(function(f){localPics.push(URL.createObjectURL(f))});
+    renderShoot();
+  }
 });
-film.addEventListener('play',function(){ducked=true;applyGain()});
-film.addEventListener('pause',function(){ducked=false;applyGain()});
-film.addEventListener('ended',function(){ducked=false;applyGain()});
 
 /* ---------- 3D tilt (mouse only) ---------- */
 var tilted=null;
@@ -1199,10 +1231,11 @@ $('langBtn').addEventListener('click',function(){
   try{localStorage.setItem('shubhLang',lang)}catch(e){}
   render();
   if(wallDocs)renderWall(wallDocs);
+  renderShoot();
 });
 
 /* ---------- Personalise drawer ---------- */
-var fields=['bride','groom','hosts','date','time','venue','city','brideFam','groomFam','airport','station','stay','contact','stream'];
+var fields=['bride','groom','hosts','date','time','venue','city','brideFam','groomFam','airport','station','stay','contact','whatsapp','stream'];
 fields.forEach(function(k){
   var el=$('f-'+k);el.value=cfg[k]||'';
   el.addEventListener('input',function(){
@@ -1211,6 +1244,7 @@ fields.forEach(function(k){
   });
 });
 $('editBtn').addEventListener('click',function(){$('drawer').classList.add('on');$('f-bride').focus()});
+$('adminBtn').addEventListener('click',function(){$('drawer').classList.remove('on');location.hash='admin'});
 $('closeDrawer').addEventListener('click',function(){$('drawer').classList.remove('on')});
 function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40)}
 function guestLink(){
@@ -1240,10 +1274,11 @@ function syncYes(){$('yesBlock').hidden=$('r-no').checked}
 $('r-yes').addEventListener('change',syncYes);$('r-no').addEventListener('change',syncYes);
 
 var dbRef=null,uid=null,isAdmin=false,dbReady=false,wallDocs=null;
-function offline(){
-  $('rsvpForm').hidden=true;$('rsvpOff').hidden=false;
-  $('blForm').hidden=true;$('blOff').hidden=false;
+function waUrl(text){
+  var n=String(cfg.whatsapp||'').replace(/\D/g,'');
+  return 'https://wa.me/'+n+'?text='+encodeURIComponent(text);
 }
+var localBless=[];
 function fillRsvp(d){
   if(!d)return;
   if(d.name)$('r-name').value=d.name;
@@ -1264,14 +1299,24 @@ $('rsvpForm').addEventListener('submit',async function(e){
     $('evBoxes').querySelectorAll('input:checked').forEach(function(i){evs.push(+i.getAttribute('data-ev'))});
     if(!evs.length){msg(out,T('rsNeedEv'),true);return}
   }
-  if(!dbReady||!uid){msg(out,T('rsOff'),true);return}
+  var gcount=yes?Math.max(1,Math.min(20,Math.floor(+$('r-guests').value||1))):0;
+  var mealTxt=$('r-meal').options[$('r-meal').selectedIndex].text;
+  function fallback(){
+    var lines=['RSVP · '+cfg.bride+' & '+cfg.groom,'Name: '+name];
+    if(yes){lines.push('Attending: '+gcount+' guest(s)','Ceremonies: '+evs.map(function(i){return EVENTS[i].en}).join(', '),'Food: '+mealTxt)}
+    else lines.push('Unable to attend');
+    var nt=$('r-note').value.trim();if(nt)lines.push('Note: '+nt);
+    var a=$('rsvpWa');a.href=waUrl(lines.join('\n'));a.hidden=false;
+    msg(out,T('rsFb'),false);
+  }
+  if(!dbReady||!uid){fallback();return}
   var data={name:name.slice(0,80),attending:yes,guests:yes?Math.max(1,Math.min(20,Math.floor(+$('r-guests').value||1))):0,events:evs,meal:$('r-meal').value,note:$('r-note').value.slice(0,200),updatedAt:Date.now()};
   btn.disabled=true;
   try{
     await dbRef.collection('rsvps').doc(uid).set(data);
     msg(out,T('rsThanks').replace('{n}',name),false);
   }catch(err){
-    msg(out,err&&err.code==='invalid_argument'?T('rsDenied'):T('rsErr'),true);
+    fallback();
   }finally{btn.disabled=false}
 });
 
@@ -1279,7 +1324,14 @@ $('rsvpForm').addEventListener('submit',async function(e){
 function renderWall(docs){
   wallDocs=docs;
   var wall=$('wall');wall.innerHTML='';
-  if(!docs.length){var p=document.createElement('p');p.className='empty';p.textContent=T('blEmpty');wall.appendChild(p);return}
+  localBless.forEach(function(d,i){
+    var card=document.createElement('div');card.className='sticky';
+    card.style.setProperty('--rot','-1deg');
+    var p=document.createElement('p');p.textContent=d.msg;
+    var b=document.createElement('b');b.textContent='— '+d.name;
+    card.appendChild(p);card.appendChild(b);wall.appendChild(card);
+  });
+  if(!docs.length&&!localBless.length){var p=document.createElement('p');p.className='empty';p.textContent=T('blEmpty');wall.appendChild(p);return}
   docs.forEach(function(snap,i){
     var d=snap.data()||{};
     var card=document.createElement('div');card.className='sticky';
@@ -1303,7 +1355,13 @@ $('blForm').addEventListener('submit',async function(e){
   var out=$('blMsgOut'),btn=$('blBtn');
   var name=$('b-name').value.trim(),text=$('b-msg').value.trim();
   if(!name||!text){msg(out,T('blNeed'),true);return}
-  if(!dbReady||!uid){msg(out,T('blOff'),true);return}
+  function bfallback(){
+    localBless.unshift({name:name.slice(0,60),msg:text.slice(0,240)});
+    renderWall(wallDocs||[]);
+    var a=$('blWa');a.href=waUrl('Blessing for '+cfg.bride+' & '+cfg.groom+'\n'+text.slice(0,240)+'\n— '+name.slice(0,60));a.hidden=false;
+    msg(out,T('blFb'),false);$('b-msg').value='';
+  }
+  if(!dbReady||!uid){bfallback();return}
   btn.disabled=true;
   try{
     var ref=dbRef.collection('blessings').doc(uid),prev=await ref.get(),now=Date.now();
@@ -1311,12 +1369,37 @@ $('blForm').addEventListener('submit',async function(e){
     await ref.set({name:name.slice(0,60),msg:text.slice(0,240),createdAt:created,updatedAt:now});
     msg(out,T('blThanks'),false);$('b-msg').value='';
   }catch(err){
-    msg(out,err&&err.code==='invalid_argument'?T('blDenied'):T('rsErr'),true);
+    bfallback();
   }finally{btn.disabled=false}
 });
 
 /* ---------- Host view ---------- */
+var lastHost=[];
+function applyAdmin(){
+  var on=isAdmin&&location.hash==='#admin';
+  document.body.classList.toggle('admin-mode',on);
+  $('host').hidden=!on;
+  if(on){
+    gate.hidden=true;document.documentElement.classList.remove('locked');
+    window.scrollTo(0,0);
+  }else if(gate.hidden){
+    ['editBtn','musicBtn','langBtn'].forEach(function(id){$(id).hidden=false});
+  }
+}
+window.addEventListener('hashchange',applyAdmin);
+$('copyList').addEventListener('click',function(){
+  var b=this,rows=['Name\tAttending\tGuests\tCeremonies\tFood\tNote'];
+  lastHost.forEach(function(sn){
+    var d=sn.data()||{};
+    rows.push([d.name||'',d.attending?'Yes':'No',d.attending?(+d.guests||0):0,Array.isArray(d.events)?d.events.map(function(i){return EVENTS[i]?EVENTS[i].en:''}).filter(Boolean).join(', '):'',d.meal||'',String(d.note||'').replace(/[\t\n]+/g,' ')].join('\t'));
+  });
+  var txt=rows.join('\n');
+  function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy list for a spreadsheet'},1500)}
+  function sel(){var ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}ta.remove()}
+  try{navigator.clipboard.writeText(txt).then(done,sel)}catch(e){sel()}
+});
 function renderHost(docs){
+  lastHost=docs;
   var att=0,guests=0,per=EVENTS.map(function(){return 0});
   docs.forEach(function(s){
     var d=s.data()||{};
@@ -1340,26 +1423,34 @@ function renderHost(docs){
 /* ---------- Shared data (db) ---------- */
 async function initData(){
   var cl=window.claude;
-  if(!cl||typeof cl.use!=='function'){offline();return}
+  if(!cl||typeof cl.use!=='function'){return}
   var user=null,db=null;
   try{user=await cl.use('user')}catch(e){}
   try{db=await cl.use('db')}catch(e){}
-  if(!db){offline();return}
+  if(!db){return}
   try{uid=user?await user.id():null}catch(e){uid=null}
-  if(!uid){offline();return}
+  if(!uid){return}
   try{isAdmin=!!((await user.canEdit())||(await user.isOwner()))}catch(e){isAdmin=false}
   dbRef=db;dbReady=true;
+  shootDocRef=db.doc('site/prewedding');
+  if(isAdmin){
+    $('adminBtn').hidden=false;applyAdmin();
+    try{db.collection('rsvps').orderBy('updatedAt','desc').limit(500).onSnapshot(function(q){renderHost(q.docs)},function(){})}catch(e){}
+  }
+  try{cl.use('assets').then(function(a){assetsApi=a;renderShoot()},function(){assetsApi=null})}catch(e){assetsApi=null}
+  try{shootDocRef.onSnapshot(function(snap){
+    var d=snap.exists?snap.data():null;
+    sharedIds=d&&Array.isArray(d.ids)?d.ids.filter(function(v){return typeof v==='string'&&/^[0-9a-f]{32}$/.test(v)}):[];
+    renderShoot();
+  },function(){})}catch(e){}
   try{var mine=await db.collection('rsvps').doc(uid).get();if(mine.exists)fillRsvp(mine.data())}catch(e){}
   try{
     db.collection('blessings').orderBy('createdAt','desc').limit(60).onSnapshot(function(q){renderWall(q.docs)},function(){});
   }catch(e){}
-  if(isAdmin){
-    $('host').hidden=false;
-    try{db.collection('rsvps').orderBy('updatedAt','desc').limit(500).onSnapshot(function(q){renderHost(q.docs)},function(){})}catch(e){}
-  }
 }
 
 render();
+renderShoot();
 syncYes();
 renderWall([]);
 initData();
